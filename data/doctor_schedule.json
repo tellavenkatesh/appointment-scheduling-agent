@@ -1,0 +1,71 @@
+{
+  "doctor": {
+    "id": "dr-001",
+    "name": "Dr. A. Example",
+    "timezone": "America/New_York",
+    "working_hours": {
+      "mon": [
+        "09:00-17:00"
+      ],
+      "tue": [
+        "09:00-17:00"
+      ],
+      "wed": [
+        "09:00-17:00"
+      ],
+      "thu": [
+        "09:00-17:00"
+      ],
+      "fri": [
+        "09:00-15:00"
+      ],
+      "sat": [],
+      "sun": []
+    },
+    "buffer_minutes": 10
+  },
+  "existing_appointments": [
+    {
+      "booking_id": "APPT-2024-001",
+      "date": "2024-01-17",
+      "start_time": "15:30",
+      "end_time": "16:00",
+      "appointment_type": "consultation",
+      "patient": {
+        "name": "John Doe",
+        "email": "john@example.com",
+        "phone": "+1-555-0100"
+      }
+    },
+    {
+      "booking_id": "APPT-ba065693",
+      "status": "confirmed",
+      "confirmation_code": "490622",
+      "date": "2024-01-17",
+      "start_time": "10:00",
+      "end_time": "10:30",
+      "appointment_type": "consultation",
+      "patient": {
+        "name": "Alice Smith",
+        "email": "alice@example.com",
+        "phone": "+1-555-0100"
+      },
+      "reason": "General checkup"
+    },
+    {
+      "booking_id": "APPT-9f86ad09",
+      "status": "confirmed",
+      "confirmation_code": "6209F9",
+      "date": "2025-11-12",
+      "start_time": "09:00",
+      "end_time": "09:45",
+      "appointment_type": "physical",
+      "patient": {
+        "name": "xyz",
+        "email": "xyz@gmail.com",
+        "phone": "298292929"
+      },
+      "reason": "checkup"
+    }
+  ]
+}
